@@ -1,0 +1,13 @@
+{
+  "name": "learn-mcp-step-03",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-05",
+  // Account notes for Stockroom's sales reps, stored in Workers KV. One
+  // namespace per step, so a later step never writes over this one's data.
+  "kv_namespaces": [
+    {
+      "binding": "NOTES",
+      "id": "a86ca412f8144de3ae87884a230c4c3a"
+    }
+  ]
+}
