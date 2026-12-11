@@ -1,0 +1,24 @@
+{
+  "name": "learn-mcp-step-04",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-06",
+  // Account notes for Stockroom's sales reps, stored in Workers KV. One
+  // namespace per step, so a later step never writes over this one's data.
+  "kv_namespaces": [
+    {
+      "binding": "MY_NOTES",
+      "id": "8d811b02683644a69edc34d9ea8d0bbd"
+    }
+  ],
+  // Better Auth's users, sessions and clients live in D1 — auth data only,
+  // kept apart from business data (which moves to Neon from step 5). The
+  // migrations folder is filled in prompt 4, when the schema is generated.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "learn-mcp-step-04-auth",
+      "database_id": "908eb3e6-812e-4bad-834d-c514a99cca0b",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
