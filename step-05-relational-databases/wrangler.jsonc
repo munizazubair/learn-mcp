@@ -1,0 +1,23 @@
+{
+	"name": "learn-mcp-step-05",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-12-06",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"hyperdrive": [
+		{
+			"binding": "HYPERDRIVE",
+			"id": "c3ea7f4dbaca46b8a25661a06ccda16e"
+		}
+	],
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "learn-mcp-step-05-auth",
+			"database_id": "1a930791-270b-4262-a430-452cb257aa05",
+			"migrations_dir": "migrations"
+		}
+	],
+	"kv_namespaces": []
+}
